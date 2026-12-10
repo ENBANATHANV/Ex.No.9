@@ -103,6 +103,17 @@ Important characteristics:
 
 **Prompt Used:** Prompt 3 – Motion-Based Prompt
 
+**Original Video** 
+
+https://github.com/user-attachments/assets/c37e99f3-069a-4383-985d-bda84c8959c5
+
+
+
+**Generated Video**
+
+https://github.com/user-attachments/assets/4f1d90b8-4e81-487e-8f29-9a82aa2f346a
+
+
 ### Step 7: Compare the Original and Generated Videos
 
 | Comparison Criteria | Original Scene | Generated Video |
